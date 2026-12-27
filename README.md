@@ -4,9 +4,9 @@
 
 **[▶ Ver la aplicación en vivo](https://bu-datacontrol.github.io/etl-python-sqlserver-dashboard/)** 
 
-En la demo puedes **insertar, modificar o anular una venta y ver cómo la carga detecta el cambio**. Ahí el origen está simulado en el navegador, porque GitHub Pages no ejecuta Python; en la versión real, el ETL lo ejecuta `app.py` contra SQL Server.
+La versión en línea muestra los datos de la última carga, porque GitHub Pages no ejecuta Python. En el computador, `app.py` ejecuta el ETL contra SQL Server con un clic.
 
-![Una venta entra al origen y el tablero se actualiza](docs/img/demo.gif)
+![Recorrido por las hojas del tablero](docs/img/demo.gif)
 
 > Datos: **Northwind**, la base de ejemplo pública de Microsoft (830 pedidos, 2.155 líneas de venta, 91 clientes y 77 productos, entre jul-1996 y may-1998).
 
@@ -88,14 +88,14 @@ pytest -q          # 9 pruebas
 3. Ejecuta `python app.py`. Instala lo que falte, hace la primera carga y abre el tablero.
 4. Ejecuta un bloque de `probar_ventas.sql` en SSMS y aprieta **Actualizar**.
 
-Para regenerar la demo: `python construir_demo.py`.
+Para regenerar la versión en línea: `python construir_demo.py`.
 
 ## Estructura
 
 ```
 ├── app.py                 # ETL incremental y servidor local
 ├── dashboard.html         # tablero conectado al ETL
-├── index.html             # demo publicada (GitHub Pages)
+├── index.html             # versión en línea (GitHub Pages)
 ├── construir_demo.py      # genera index.html
 ├── config.ini             # servidor, base, puerto y supuestos
 ├── probar_ventas.sql      # insertar, modificar y borrar ventas de prueba
