@@ -2,7 +2,7 @@
 
 **ETL incremental hecho en Python, de punta a punta y con un solo clic.** Extrae los datos de SQL Server, detecta qué filas cambiaron con un hash, las carga en un modelo estrella, valida el resultado contra el origen y actualiza un tablero HTML con informe ejecutivo en PDF.
 
-**[▶ Ver la aplicación en vivo](https://bu-datacontrol.github.io/etl-python-sqlserver-dashboard/)** · funciona en el navegador, sin instalar nada
+**[▶ Ver la aplicación en vivo](https://bu-datacontrol.github.io/etl-python-sqlserver-dashboard/)** 
 
 En la demo puedes **insertar, modificar o anular una venta y ver cómo la carga detecta el cambio**. Ahí el origen está simulado en el navegador, porque GitHub Pages no ejecuta Python; en la versión real, el ETL lo ejecuta `app.py` contra SQL Server.
 
